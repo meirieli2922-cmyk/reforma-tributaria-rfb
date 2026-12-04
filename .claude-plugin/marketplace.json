@@ -1,0 +1,13 @@
+{
+  "name": "reforma-tributaria-rfb",
+  "owner": {
+    "name": "SÓC.IA (Nathalia Fava)"
+  },
+  "plugins": [
+    {
+      "name": "reforma-tributaria-rfb",
+      "source": "./",
+      "description": "Consulta a base oficial da Calculadora da Reforma Tributária da Receita Federal (CST, cClassTrib, reduções, LC 214/2025, NCM, NBS) e simula CBS e IBS."
+    }
+  ]
+}
